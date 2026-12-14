@@ -1,0 +1,4 @@
+# Альтернатива сервису updater: cron на хосте (Linux/macOS), crontab -e
+# Каждый день в 06:00 обновить индекс; вывод — в logs/cron.log.
+# Ошибки: скрипт сам делает 3 повтора, при неудаче оставляет старый индекс и возвращает код 1.
+0 6 * * * cd /path/to/Sprint_7 && docker compose run --rm updater python scripts/update_index.py >> logs/cron.log 2>&1
