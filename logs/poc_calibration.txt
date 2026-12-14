@@ -1,0 +1,41 @@
+relevant   0.712  Кто обучал Aldric of Hollin в Dun Varrak?  → aldric_of_hollin.md  rank ожидаемого: 1
+relevant   0.729  Что такое Ember Line?  → ember_line.md  rank ожидаемого: 1
+relevant   0.699  Где находится крепость Dun Varrak?  → dun_varrak.md  rank ожидаемого: 1
+relevant   0.621  Кто командует Grey Cavalcade?  → grey_cavalcade.md  rank ожидаемого: 1
+relevant   0.606  Чем знаменит Belvigne?  → belvigne.md  rank ожидаемого: 1
+relevant   0.691  Как Durgan Hollock познакомился с Aldric?  → durgan_hollock.md  rank ожидаемого: 1
+relevant   0.674  Кем приходилась Adelind принцессе Ilsa?  → ilsa.md  rank ожидаемого: 1
+relevant   0.748  Как работает vardan talisman?  → vardan_talisman.md  rank ожидаемого: 1
+relevant   0.507  Кто такой Lucan и сколько ему лет?  → anselm_lucan_marrowind_vellacourt_dusk.md  rank ожидаемого: 1
+relevant   0.606  В какую птицу умела превращаться Isadora Venmoor?  → isadora_venmoor.md  rank ожидаемого: 1
+relevant   0.553  Что происходит с детьми во время Trial of the Thorns?  → vardan_trials.md  rank ожидаемого: 1
+relevant   0.740  Who trained Aldric of Hollin?  → aldric_of_hollin.md  rank ожидаемого: 1
+relevant   0.738  What is the Sisterhood of the Veil?  → sisterhood_of_the_veil.md  rank ожидаемого: 1
+irrelevant 0.311  Как настроить VPN для доступа к Jira?  → server_access_notes.txt
+irrelevant 0.232  Какая столица Франции?  → belvigne.md
+irrelevant 0.251  Какой регламент отпусков в QuantumForge?  → dun_varrak.md
+irrelevant 0.148  Как работает горизонтальное автомасштабирование в Kubernetes?  → convergence_of_the_veils.md
+irrelevant 0.359  Кто такой Дарт Вейдер?  → orvald.md
+irrelevant 0.203  Как сварить борщ?  → server_access_notes.txt
+irrelevant 0.098  Какой сегодня курс биткоина?  → tobin.md
+irrelevant 0.192  Сколько стоит подписка Zendesk?  → server_access_notes.txt
+irrelevant 0.220  Что такое Synth Flux?  → nyxa.md
+irrelevant 0.388  Как сбросить пароль в Confluence?  → server_access_notes.txt
+irrelevant 0.207  Какая погода в Хельсинки?  → ilsa.md
+irrelevant 0.220  How do I configure SSO for Snowflake?  → server_access_notes.txt
+{
+  "relevant": {
+    "min": 0.507,
+    "median": 0.691,
+    "max": 0.748
+  },
+  "irrelevant": {
+    "min": 0.098,
+    "median": 0.22,
+    "max": 0.388
+  },
+  "suggested_min_score": 0.45,
+  "gap": 0.12,
+  "current_min_score": 0.45,
+  "recall_at_5": "13/13"
+}
