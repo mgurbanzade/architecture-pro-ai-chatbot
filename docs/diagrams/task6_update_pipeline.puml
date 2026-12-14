@@ -1,0 +1,76 @@
+@startuml task6_update_pipeline
+!pragma layout smetana
+skinparam defaultFontName "DejaVu Sans"
+skinparam shadowing false
+skinparam ArrowColor #444444
+skinparam componentStyle rectangle
+skinparam rectangle {
+  RoundCorner 8
+}
+left to right direction
+
+title Задание 6. Ежедневное обновление базы знаний
+
+actor "Синхронизация\n(Git, S3, Confluence)\nили сотрудник" as Author
+
+folder "Источник документов\n./knowledge_base (том, только чтение)" as Source {
+  file "*.md, *.txt" as Docs
+}
+
+node "Docker: сервис updater" as Updater {
+  component "scheduler.py\nкаждый день в 06:00\n(UPDATE_AT, TZ=Europe/Helsinki)" as Scheduler
+  component "update_index.py" as Update {
+    rectangle "1. Скан и diff по sha256\nс манифестом индекса" as Scan
+    rectangle "2. Чанки 200 слов,\nперекрытие 40\n+ метаданные и риски" as Chunk
+    rectangle "3. Удаление чанков\nизменённых и удалённых\nфайлов по id" as Delete
+    rectangle "4. Эмбеддинги\nновых чанков" as Embed
+    rectangle "5. Атомарная запись\nновой версии" as Save
+  }
+}
+
+cloud "OpenAI API (EU)\ntext-embedding-3-small" as OpenAI
+
+folder "FAISS-индекс\n./index (общий том)" as Index {
+  file "index.faiss\nвекторы" as Faiss
+  file "index.pkl\nтексты и метаданные" as Pkl
+  file "manifest.json\nверсия, файлы → chunk_id" as Manifest
+}
+
+folder "Логи ./logs" as Logs {
+  file "update_index.log\nJSON Lines: время, файлы,\nчанки, размер, ошибки" as UpdLog
+}
+
+node "Docker: сервис bot" as Bot {
+  component "telegram_bot.py → RagBot" as Rag
+}
+
+Author --> Docs : новые и\nизменённые файлы
+Scheduler --> Update : запуск;\nпри ошибке 3 повтора\n30 → 60 → 120 с
+Docs --> Scan
+Manifest --> Scan : хеши прошлой\nверсии
+Scan --> Chunk
+Scan --> Delete
+Chunk --> Embed
+Embed --> OpenAI : батчи до 256 чанков
+OpenAI --> Embed : векторы 1 536
+Delete --> Save
+Embed --> Save
+Save --> Faiss
+Save --> Pkl
+Save --> Manifest : пишется последним
+Update --> UpdLog : итог запуска
+Rag --> Manifest : перед каждым запросом:\nновая версия → перечитать индекс
+
+note bottom of Save
+  Новая версия пишется в index/.staging
+  и подменяет файлы через os.replace.
+  Если обновление упало, старый индекс
+  остаётся рабочим, бот продолжает отвечать.
+end note
+
+note top of Scheduler
+  Альтернатива: cron на хосте
+  0 6 * * * docker compose run --rm
+  updater python scripts/update_index.py
+end note
+@enduml
