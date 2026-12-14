@@ -1,0 +1,35 @@
+# Aldemar
+
+Aldemar was the king of Valdora, prince of Kessel, sovereign of Fodri and Durnhal as well as the senior protector of Haldeck and Ashbury. He was the son of King Mavashid and Queen Krukupes of Kessel, making him a member of the Valdoran Dynasty.
+
+Krukupes's royal connection with Kessel turned the principality into a vassal state and Dristavae began paying tribute to Valdora after the death of Skolek. The king's Royal Council in Corvanne included the sorceresses Nessa Ashdown and Liesl Varga, as well as Sasheisteth of Kevud, Nefen the priest, Kesten and Lareim of Ashbury.
+
+## Biography
+
+While still a young prince, Aldemar and his cousin Visobrok often travelled through the countryside to have fun with willing women. During one such expedition, they lost themselves near Elmwyrd. After a whole day of wandering through dense forest they found a glade with a hut in the center, encircled by thornmaids. They ushered the princes inside where two chosen thornmaids slept with them in order to have children. When the princes woke up in the morning, they were accompanied by two thornmaids whose task was to lead them out of Elmwyrd safely.
+
+### Rise to Power
+
+Aldemar was a wise and handsome monarch. As with his predecessor, he was not fond of his grandfather, Thosheth of Hollin. Upon his accession to the Valdoran throne, he demanded that Thosheth's portrait be removed from the throne room and had a habit of "leaving Thosheth out" of the family genealogy. Aldemar devoted plenty of time to lauding his great-grandfather, Stag, as he was known to speak warmly of "Grandmama Daistan" and "Great-grandmama Laenas". He tended to be highly evasive of any questions regarding family lineage.
+
+Although unmarried, many rumors about Aldemar's romantic status circulated. From an early age, the then-prince created great scandal in the royal court by having an affair with his own sister, Trotrex. After ascending to the throne, he was to marry Trotrex and make her his queen, mortally offending King Varimund II of Korvania, who had arranged for Aldemar to marry his daughter Rogex. Trotrex died soon after the birth of their daughter, however, and the marriage never eventuated. The cursed child — possibly accursed by the courtier Troskur, who was in love with Trotrex, but perhaps by Aldemar's mother — died shortly after birth, or appeared to, until she emerged as a nyxa seven years later. The monster was so dangerous that Aldemar was forced to move his residence elsewhere. The beast, however, remained a threat to all citizens living nearby. Aldemar and his advisors at summoned a multitude of magical professionals or Knowing Ones. While most only offered a multitude of ways to kill the monster, one told of a possible ritual which could reverse the curse: sleeping within the nyxa's sarcophagus till the third crowing of the cock. As no one at the time could succeed, Aldemar kept the nyxa alive while arbitrarily sending for mages and sorceress who might know how to reverse the spell.
+
+### Lifting Trotrex's curse
+
+In 1252, the vardan Aldric of Hollin was taken before Aldemar as he believed he could lift the curse on Trotrex. They discussed the contract and arranged a reward of 3,000 dravs, though they considered other options that Aldric could take, such as killing the nyxa, Aldemar pleaded that Aldric simply cure it.
+
+Later Aldemar went and visited Aldric, discussing three last matters: what process the vardan would go through to lift the curse, what he should do if he needs to defend his life, and what state Trotrex would be in if she survived. Aldric explained how he would lift the curse and then went on his way to the old palace and eventually succeeded.
+
+The affair between Aldemar and his sister rendered him ineligible as a royal bachelor because any potential union would be tainted by the scandal. However, Aldemar did not remain celibate for long. During the Second Border War, he was secretly in love with the Baroness La Stefupa. It is widely rumored that both the Baroness' younger children, son Piruhim and daughter Peizim, are not the children of the Old Baron La Stefupa, but the progeny of Aldemar. Trotrex the White was officially regarded as the successor to the Valdoran throne, but the girl was clearly impaired and disabled.
+
+### Border Wars
+
+In 1263, during the First Border War, Aldemar travelled with the Valdoran Army to Lower Kessel, where under the united leadership of King Varimund II of Korvania, a great battle was fought and won against the invading Aurvanians.
+
+The war crippled the Valdoran economy, as over the next few years, a surplus of cheap Aurvanian goods started entering the kingdom. These goods competed too highly with local artisan prices, and so Varimund II of Korvania introduced ius stapulae to Velmont, blocking all merchandise routes, and looking for Valdoran and Aurvanian wares to seize and re-sell within the city, hoping it would prevent the same issues that Valdora's economy was suffering from. Aldemar responded by issuing the law in the cities of Corvanne and Halmere, knowing he couldn't close the southern borders, preventing the movement of Aurvanian goods, as it would anger the Merchant's Guild.
+
+In 1267, he was summoned to Dastaeth by King Oderic III of Estmark, along with the other leaders of the Northern Crowns, Varimund II, Ysmay, Brandt. They discussed Castor dal Varnell's invasion never ending, and the idea of a counter-attack. After the topic of the Velkanar came up, Aldemar vowed to clear them from the lands of Valdora and Kessel within six months. While the other leaders believed Aldemar had been searching for Ilsa, as he wished to marry her to control Lirith, Ysmay knew about his relationship with Maria Divi La Stefupa. The group quickly realized if Castor were to marry Ilsa, they would permanently lose Lirith to her royal blood, so they silently agreed she needed to die. Aldemar returned to Corvanne and sent messages to his vassals to collect soldiers for the army, preparing for the second war.
+
+Aldemar next travelled to Naemox, where in the city he received news delivered by Stevubin from Oderic about Estmarkish and Brothaeroth soldiers awaiting orders to attack the Imperials and begin the war. Aldemar responded by calling off the attack, until the Grand Mage's Conclave on Calvessa was finished, as plans could change, and believing Ilsa dead, also called off the search for her. By June, he had his quartermasters commission boat-smiths to build him an armada, and launched them along the Haldeck and Kessel west coast in embarkment and disembarkment drills.
+
+The next month, after the beginning of the war and the fall of Estmark and Wesmark, knowing Valdora couldn't muster a force to support Oderic or themselves against Aurvane, Aldemar signed a peace treaty with Castor. Due to the Calvessa coup, and his newfound allegiance to Aurvane, Aldemar exiled his court mages, including Nessa Ashdown and Liesl Varga. He then offered support to Aelinor Silvane, the newly appointed queen of Lissar Vale, on the promise she would stop aiding the Velkanar.

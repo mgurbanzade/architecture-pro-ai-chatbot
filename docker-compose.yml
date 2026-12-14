@@ -1,0 +1,49 @@
+# Бот и FAISS-индекс. FAISS — библиотека внутри процесса бота, а не отдельный сервер:
+# индекс лежит в общем томе ./index, его строит и обновляет сервис updater,
+# бот читает и подхватывает новую версию без перезапуска.
+#
+#   cp .env.example .env    # заполнить OPENAI_API_KEY и TELEGRAM_BOT_TOKEN
+#   docker compose up -d --build
+#   docker compose run --rm bot python -m app.cli "вопрос"
+#   docker compose run --rm updater python scripts/update_index.py
+
+x-common: &common
+  build: .
+  image: rag-bot:latest
+  env_file: .env
+  restart: unless-stopped
+
+services:
+  bot:
+    <<: *common
+    command: ["python", "-m", "app.telegram_bot"]
+    environment:
+      KB_DIR: /data/knowledge_base
+      INDEX_DIR: /data/index
+      LOG_DIR: /data/logs
+    volumes:
+      - ./index:/data/index
+      - ./logs:/data/logs
+    depends_on:
+      updater:
+        condition: service_healthy
+
+  updater:
+    <<: *common
+    command: ["python", "scripts/scheduler.py"]
+    environment:
+      KB_DIR: /data/knowledge_base
+      INDEX_DIR: /data/index
+      LOG_DIR: /data/logs
+      TZ: Europe/Helsinki
+      UPDATE_AT: "06:00"
+    volumes:
+      - ./knowledge_base:/data/knowledge_base:ro
+      - ./index:/data/index
+      - ./logs:/data/logs
+    healthcheck:
+      test: ["CMD", "test", "-f", "/data/index/manifest.json"]
+      interval: 10s
+      timeout: 3s
+      retries: 30
+      start_period: 10s

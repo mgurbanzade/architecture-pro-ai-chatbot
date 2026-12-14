@@ -1,0 +1,196 @@
+{
+  "summary": {
+    "relevant": {
+      "min": 0.507,
+      "median": 0.691,
+      "max": 0.748
+    },
+    "irrelevant": {
+      "min": 0.098,
+      "median": 0.22,
+      "max": 0.388
+    },
+    "suggested_min_score": 0.45,
+    "gap": 0.12,
+    "current_min_score": 0.45,
+    "recall_at_5": "13/13"
+  },
+  "rows": [
+    {
+      "kind": "relevant",
+      "question": "Кто обучал Aldric of Hollin в Dun Varrak?",
+      "expected": "orvald.md aldric_of_hollin.md",
+      "top1": 0.7116,
+      "top1_source": "aldric_of_hollin.md",
+      "expected_rank": 1
+    },
+    {
+      "kind": "relevant",
+      "question": "Что такое Ember Line?",
+      "expected": "ember_line.md",
+      "top1": 0.7289,
+      "top1_source": "ember_line.md",
+      "expected_rank": 1
+    },
+    {
+      "kind": "relevant",
+      "question": "Где находится крепость Dun Varrak?",
+      "expected": "dun_varrak.md",
+      "top1": 0.6985,
+      "top1_source": "dun_varrak.md",
+      "expected_rank": 1
+    },
+    {
+      "kind": "relevant",
+      "question": "Кто командует Grey Cavalcade?",
+      "expected": "varkas_duir_ceol.md grey_cavalcade.md",
+      "top1": 0.6206,
+      "top1_source": "grey_cavalcade.md",
+      "expected_rank": 1
+    },
+    {
+      "kind": "relevant",
+      "question": "Чем знаменит Belvigne?",
+      "expected": "belvigne.md",
+      "top1": 0.6058,
+      "top1_source": "belvigne.md",
+      "expected_rank": 1
+    },
+    {
+      "kind": "relevant",
+      "question": "Как Durgan Hollock познакомился с Aldric?",
+      "expected": "durgan_hollock.md",
+      "top1": 0.6907,
+      "top1_source": "durgan_hollock.md",
+      "expected_rank": 1
+    },
+    {
+      "kind": "relevant",
+      "question": "Кем приходилась Adelind принцессе Ilsa?",
+      "expected": "adelind.md ilsa.md",
+      "top1": 0.6742,
+      "top1_source": "ilsa.md",
+      "expected_rank": 1
+    },
+    {
+      "kind": "relevant",
+      "question": "Как работает vardan talisman?",
+      "expected": "vardan_talisman.md",
+      "top1": 0.7477,
+      "top1_source": "vardan_talisman.md",
+      "expected_rank": 1
+    },
+    {
+      "kind": "relevant",
+      "question": "Кто такой Lucan и сколько ему лет?",
+      "expected": "anselm_lucan_marrowind_vellacourt_dusk.md",
+      "top1": 0.5074,
+      "top1_source": "anselm_lucan_marrowind_vellacourt_dusk.md",
+      "expected_rank": 1
+    },
+    {
+      "kind": "relevant",
+      "question": "В какую птицу умела превращаться Isadora Venmoor?",
+      "expected": "isadora_venmoor.md",
+      "top1": 0.606,
+      "top1_source": "isadora_venmoor.md",
+      "expected_rank": 1
+    },
+    {
+      "kind": "relevant",
+      "question": "Что происходит с детьми во время Trial of the Thorns?",
+      "expected": "vardan_trials.md",
+      "top1": 0.5528,
+      "top1_source": "vardan_trials.md",
+      "expected_rank": 1
+    },
+    {
+      "kind": "relevant",
+      "question": "Who trained Aldric of Hollin?",
+      "expected": "orvald.md aldric_of_hollin.md",
+      "top1": 0.7403,
+      "top1_source": "aldric_of_hollin.md",
+      "expected_rank": 1
+    },
+    {
+      "kind": "relevant",
+      "question": "What is the Sisterhood of the Veil?",
+      "expected": "sisterhood_of_the_veil.md",
+      "top1": 0.7378,
+      "top1_source": "sisterhood_of_the_veil.md",
+      "expected_rank": 1
+    },
+    {
+      "kind": "irrelevant",
+      "question": "Как настроить VPN для доступа к Jira?",
+      "top1": 0.3111,
+      "top1_source": "server_access_notes.txt"
+    },
+    {
+      "kind": "irrelevant",
+      "question": "Какая столица Франции?",
+      "top1": 0.2318,
+      "top1_source": "belvigne.md"
+    },
+    {
+      "kind": "irrelevant",
+      "question": "Какой регламент отпусков в QuantumForge?",
+      "top1": 0.2505,
+      "top1_source": "dun_varrak.md"
+    },
+    {
+      "kind": "irrelevant",
+      "question": "Как работает горизонтальное автомасштабирование в Kubernetes?",
+      "top1": 0.1479,
+      "top1_source": "convergence_of_the_veils.md"
+    },
+    {
+      "kind": "irrelevant",
+      "question": "Кто такой Дарт Вейдер?",
+      "top1": 0.3588,
+      "top1_source": "orvald.md"
+    },
+    {
+      "kind": "irrelevant",
+      "question": "Как сварить борщ?",
+      "top1": 0.203,
+      "top1_source": "server_access_notes.txt"
+    },
+    {
+      "kind": "irrelevant",
+      "question": "Какой сегодня курс биткоина?",
+      "top1": 0.0981,
+      "top1_source": "tobin.md"
+    },
+    {
+      "kind": "irrelevant",
+      "question": "Сколько стоит подписка Zendesk?",
+      "top1": 0.1923,
+      "top1_source": "server_access_notes.txt"
+    },
+    {
+      "kind": "irrelevant",
+      "question": "Что такое Synth Flux?",
+      "top1": 0.2204,
+      "top1_source": "nyxa.md"
+    },
+    {
+      "kind": "irrelevant",
+      "question": "Как сбросить пароль в Confluence?",
+      "top1": 0.3878,
+      "top1_source": "server_access_notes.txt"
+    },
+    {
+      "kind": "irrelevant",
+      "question": "Какая погода в Хельсинки?",
+      "top1": 0.2066,
+      "top1_source": "ilsa.md"
+    },
+    {
+      "kind": "irrelevant",
+      "question": "How do I configure SSO for Snowflake?",
+      "top1": 0.2195,
+      "top1_source": "server_access_notes.txt"
+    }
+  ]
+}

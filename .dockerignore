@@ -1,0 +1,12 @@
+.env
+.venv
+.git
+__pycache__
+*.pyc
+data
+docs
+screenshots
+knowledge_base
+index
+logs
+tests

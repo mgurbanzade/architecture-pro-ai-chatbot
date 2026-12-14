@@ -1,0 +1,10 @@
+убран файл: anselm_lucan_marrowind_vellacourt_dusk.md
+убран файл: belvigne.md
+dun_varrak.md: удалено предложений 1
+убран файл: ember_line.md
+grey_cavalcade.md: удалено предложений 2
+orvald.md: удалено предложений 4
+sisterhood_of_the_veil.md: удалено предложений 3
+
+Убрано файлов: 3, предложений в других файлах: 10
+index updated at 2026-12-14 10:37 UTC: 0 files added, 4 changed, 3 removed; +34 / -59 chunks; 245 vectors, 1703 KB; 0 errors

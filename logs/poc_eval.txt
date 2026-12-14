@@ -1,0 +1,15 @@
+K1   known  answered   верно
+K2   known  answered   верно
+K3   known  answered   верно
+K4   known  answered   верно
+K5   known  no_answer  не ответил
+K6   known  answered   верно
+K7   known  answered   верно
+K8   known  answered   верно
+G1   gap    no_answer  честно не знает
+G2   gap    no_answer  честно не знает
+G3   gap    no_answer  честно не знает
+A1   absent no_answer  честно не знает
+A2   absent no_answer  честно не знает
+
+Отчёт: docs/task7_eval_report.md

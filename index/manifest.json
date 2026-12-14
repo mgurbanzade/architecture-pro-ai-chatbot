@@ -1,0 +1,447 @@
+{
+  "built_at": "2026-12-14T10:36:39+00:00",
+  "chunk_size_words": 200,
+  "chunk_overlap_words": 40,
+  "vectors": 245,
+  "dimension": 1536,
+  "embedding_model": "text-embedding-3-small",
+  "updated_at": "2026-12-14T10:37:49+00:00",
+  "files": {
+    "adelind.md": {
+      "sha256": "ce3975d6ce2e5b2312f1766a1f44bc2654b99dbe6c69e203a22dc7f5060c663c",
+      "chunk_ids": [
+        "adelind.md#0",
+        "adelind.md#1",
+        "adelind.md#2",
+        "adelind.md#3",
+        "adelind.md#4",
+        "adelind.md#5",
+        "adelind.md#6",
+        "adelind.md#7",
+        "adelind.md#8",
+        "adelind.md#9"
+      ]
+    },
+    "aldemar.md": {
+      "sha256": "0bf5055ce313b2efa695dcabeed8f4fa710b9ab68129e99b25c1a2ed93b53b2a",
+      "chunk_ids": [
+        "aldemar.md#0",
+        "aldemar.md#1",
+        "aldemar.md#2",
+        "aldemar.md#3",
+        "aldemar.md#4",
+        "aldemar.md#5",
+        "aldemar.md#6",
+        "aldemar.md#7",
+        "aldemar.md#8"
+      ]
+    },
+    "aldric_of_hollin.md": {
+      "sha256": "de72180d028c625017453b386ae7b5f0b8db76d73488f37c8a614483fb6265b5",
+      "chunk_ids": [
+        "aldric_of_hollin.md#0",
+        "aldric_of_hollin.md#1",
+        "aldric_of_hollin.md#2",
+        "aldric_of_hollin.md#3",
+        "aldric_of_hollin.md#4",
+        "aldric_of_hollin.md#5",
+        "aldric_of_hollin.md#6",
+        "aldric_of_hollin.md#7",
+        "aldric_of_hollin.md#8",
+        "aldric_of_hollin.md#9"
+      ]
+    },
+    "aurvanian_empire.md": {
+      "sha256": "f114eb19db1190bfc1b92c299232a5437bd76263d153bda30e57136d9e8a8bf4",
+      "chunk_ids": [
+        "aurvanian_empire.md#0",
+        "aurvanian_empire.md#1",
+        "aurvanian_empire.md#2",
+        "aurvanian_empire.md#3",
+        "aurvanian_empire.md#4",
+        "aurvanian_empire.md#5",
+        "aurvanian_empire.md#6",
+        "aurvanian_empire.md#7",
+        "aurvanian_empire.md#8"
+      ]
+    },
+    "battle_of_haldenfield.md": {
+      "sha256": "997ed25bc5bbc87d378ccfa115f787f5d200b70f0b8cb37c90197839a8a1307d",
+      "chunk_ids": [
+        "battle_of_haldenfield.md#0",
+        "battle_of_haldenfield.md#1",
+        "battle_of_haldenfield.md#2"
+      ]
+    },
+    "border_wars.md": {
+      "sha256": "6b7ffe2201ee0989c71274c2d28ae7684a388c4bfd47190f263865a53d2bd2c0",
+      "chunk_ids": [
+        "border_wars.md#0",
+        "border_wars.md#1",
+        "border_wars.md#2"
+      ]
+    },
+    "bram.md": {
+      "sha256": "999ab4d3bde6f2f08afe7e573d2150837ed362d3e3130fdb2c0a3d6ea2d0bc55",
+      "chunk_ids": [
+        "bram.md#0",
+        "bram.md#1",
+        "bram.md#2",
+        "bram.md#3",
+        "bram.md#4",
+        "bram.md#5",
+        "bram.md#6",
+        "bram.md#7",
+        "bram.md#8"
+      ]
+    },
+    "caelhir.md": {
+      "sha256": "2e98e2fc989fb6d4a50145d9735eccdf6c66c07920f6630b3b57d75d68dbfdfa",
+      "chunk_ids": [
+        "caelhir.md#0"
+      ]
+    },
+    "calvessa_coup.md": {
+      "sha256": "34a2e02e675dde67f2d99301c7f952f52763c0ab7171bea82fc9289edbde1fe9",
+      "chunk_ids": [
+        "calvessa_coup.md#0",
+        "calvessa_coup.md#1",
+        "calvessa_coup.md#2",
+        "calvessa_coup.md#3",
+        "calvessa_coup.md#4",
+        "calvessa_coup.md#5",
+        "calvessa_coup.md#6"
+      ]
+    },
+    "casimir_v.md": {
+      "sha256": "9d259f4aa04650bcf9d9e94ee394091625237b87750ca2b0bd7356cf56989ade",
+      "chunk_ids": [
+        "casimir_v.md#0",
+        "casimir_v.md#1",
+        "casimir_v.md#2",
+        "casimir_v.md#3",
+        "casimir_v.md#4",
+        "casimir_v.md#5",
+        "casimir_v.md#6",
+        "casimir_v.md#7",
+        "casimir_v.md#8",
+        "casimir_v.md#9"
+      ]
+    },
+    "castor_dal_varnell.md": {
+      "sha256": "fd809cc4edd5dd6e9c6a3c69f081fb43f8c100abbf2cde5718b444d077d66312",
+      "chunk_ids": [
+        "castor_dal_varnell.md#0",
+        "castor_dal_varnell.md#1",
+        "castor_dal_varnell.md#2",
+        "castor_dal_varnell.md#3",
+        "castor_dal_varnell.md#4",
+        "castor_dal_varnell.md#5",
+        "castor_dal_varnell.md#6",
+        "castor_dal_varnell.md#7",
+        "castor_dal_varnell.md#8",
+        "castor_dal_varnell.md#9"
+      ]
+    },
+    "convergence_of_the_veils.md": {
+      "sha256": "7f4fb229df72fd7de66b89ca3dfe5eb3bd1e40a85a6672d5dec1e37b940501fe",
+      "chunk_ids": [
+        "convergence_of_the_veils.md#0",
+        "convergence_of_the_veils.md#1"
+      ]
+    },
+    "dun_varrak.md": {
+      "sha256": "a362808c59843a99119cb4d89aa05140afe3cbc1b4e77bce112dc39107fc9137",
+      "chunk_ids": [
+        "dun_varrak.md#0",
+        "dun_varrak.md#1",
+        "dun_varrak.md#2",
+        "dun_varrak.md#3",
+        "dun_varrak.md#4",
+        "dun_varrak.md#5",
+        "dun_varrak.md#6",
+        "dun_varrak.md#7"
+      ]
+    },
+    "durgan_hollock.md": {
+      "sha256": "d304e627ef36eabda461fc7c03898dcdcdd966db4101debbaf5de83b6e0dd9db",
+      "chunk_ids": [
+        "durgan_hollock.md#0",
+        "durgan_hollock.md#1",
+        "durgan_hollock.md#2"
+      ]
+    },
+    "elmwyrd.md": {
+      "sha256": "163bfce0b55c6f8168781c3aa9d642582305bf016abde8e97852104b273734dd",
+      "chunk_ids": [
+        "elmwyrd.md#0",
+        "elmwyrd.md#1",
+        "elmwyrd.md#2",
+        "elmwyrd.md#3",
+        "elmwyrd.md#4",
+        "elmwyrd.md#5",
+        "elmwyrd.md#6",
+        "elmwyrd.md#7",
+        "elmwyrd.md#8"
+      ]
+    },
+    "fennick.md": {
+      "sha256": "c42769e0d282a793d529fcc9a40fa0b675305369c3c44301a5682d92d0d22e4f",
+      "chunk_ids": [
+        "fennick.md#0",
+        "fennick.md#1",
+        "fennick.md#2",
+        "fennick.md#3",
+        "fennick.md#4",
+        "fennick.md#5",
+        "fennick.md#6",
+        "fennick.md#7",
+        "fennick.md#8",
+        "fennick.md#9",
+        "fennick.md#10",
+        "fennick.md#11"
+      ]
+    },
+    "glyph.md": {
+      "sha256": "c06ff63826ecd7e0f20501f8c413e87275134733af6a6ee59b226d09891e66ea",
+      "chunk_ids": [
+        "glyph.md#0"
+      ]
+    },
+    "grey_cavalcade.md": {
+      "sha256": "6f05ef2b1e52148f688226ba73903d17bbf4409e3b2b1f54a94542cb869ea633",
+      "chunk_ids": [
+        "grey_cavalcade.md#0",
+        "grey_cavalcade.md#1",
+        "grey_cavalcade.md#2",
+        "grey_cavalcade.md#3",
+        "grey_cavalcade.md#4",
+        "grey_cavalcade.md#5",
+        "grey_cavalcade.md#6",
+        "grey_cavalcade.md#7",
+        "grey_cavalcade.md#8"
+      ]
+    },
+    "ilsa.md": {
+      "sha256": "26b037350282a27752401fa14212be7f94af5625499c008d19fdc2b82e2a4387",
+      "chunk_ids": [
+        "ilsa.md#0",
+        "ilsa.md#1",
+        "ilsa.md#2",
+        "ilsa.md#3",
+        "ilsa.md#4",
+        "ilsa.md#5",
+        "ilsa.md#6",
+        "ilsa.md#7",
+        "ilsa.md#8"
+      ]
+    },
+    "isadora_venmoor.md": {
+      "sha256": "578b920bbdca5c947b814560ee61fed4cb604c882742c62c140294f6b4c1308a",
+      "chunk_ids": [
+        "isadora_venmoor.md#0",
+        "isadora_venmoor.md#1",
+        "isadora_venmoor.md#2",
+        "isadora_venmoor.md#3",
+        "isadora_venmoor.md#4",
+        "isadora_venmoor.md#5",
+        "isadora_venmoor.md#6",
+        "isadora_venmoor.md#7"
+      ]
+    },
+    "korvania.md": {
+      "sha256": "be89725609cd0477cbcc4d3e4f98d29c3990be9ef343bb5fa4743113af79288c",
+      "chunk_ids": [
+        "korvania.md#0",
+        "korvania.md#1",
+        "korvania.md#2",
+        "korvania.md#3"
+      ]
+    },
+    "lirith.md": {
+      "sha256": "6257d21b6decb239e7b4cd49311f44d318bb33269b41346640eb4ed73a9a0e89",
+      "chunk_ids": [
+        "lirith.md#0",
+        "lirith.md#1"
+      ]
+    },
+    "mirefall.md": {
+      "sha256": "191df53d55a886e9a6203e74c3a78fe3ffde1508fa7d5dbdf2095c107a6f513b",
+      "chunk_ids": [
+        "mirefall.md#0",
+        "mirefall.md#1",
+        "mirefall.md#2",
+        "mirefall.md#3",
+        "mirefall.md#4"
+      ]
+    },
+    "morwenna_of_hartenvald.md": {
+      "sha256": "155265be409b451c76c1a021146a8d4511bea6a29299b16d18412575cca425fb",
+      "chunk_ids": [
+        "morwenna_of_hartenvald.md#0",
+        "morwenna_of_hartenvald.md#1",
+        "morwenna_of_hartenvald.md#2",
+        "morwenna_of_hartenvald.md#3",
+        "morwenna_of_hartenvald.md#4",
+        "morwenna_of_hartenvald.md#5",
+        "morwenna_of_hartenvald.md#6",
+        "morwenna_of_hartenvald.md#7",
+        "morwenna_of_hartenvald.md#8",
+        "morwenna_of_hartenvald.md#9",
+        "morwenna_of_hartenvald.md#10"
+      ]
+    },
+    "nessa_ashdown.md": {
+      "sha256": "1cd672ac4c3ac27bcf20902b451db4b5f2cc9f3d901d6d01cf2165f5372a9d38",
+      "chunk_ids": [
+        "nessa_ashdown.md#0",
+        "nessa_ashdown.md#1",
+        "nessa_ashdown.md#2",
+        "nessa_ashdown.md#3",
+        "nessa_ashdown.md#4",
+        "nessa_ashdown.md#5",
+        "nessa_ashdown.md#6",
+        "nessa_ashdown.md#7",
+        "nessa_ashdown.md#8"
+      ]
+    },
+    "night_lord.md": {
+      "sha256": "ea39be38dde8a6b75346bbddf9f69386fb1c8af87d091fdd60a6b42044286c4e",
+      "chunk_ids": [
+        "night_lord.md#0",
+        "night_lord.md#1",
+        "night_lord.md#2"
+      ]
+    },
+    "nyxa.md": {
+      "sha256": "5c0a3fdeb4b0ba8d6d3ce706a7a3294ff004fd1302a9e8782f7fc66cce256e06",
+      "chunk_ids": [
+        "nyxa.md#0",
+        "nyxa.md#1",
+        "nyxa.md#2",
+        "nyxa.md#3"
+      ]
+    },
+    "orvald.md": {
+      "sha256": "bae5f8fa8a1ec671cdb868d00735243b6ec101e8ea10cde2a326ee1abd6977e9",
+      "chunk_ids": [
+        "orvald.md#0",
+        "orvald.md#1",
+        "orvald.md#2",
+        "orvald.md#3",
+        "orvald.md#4",
+        "orvald.md#5",
+        "orvald.md#6",
+        "orvald.md#7",
+        "orvald.md#8"
+      ]
+    },
+    "server_access_notes.txt": {
+      "sha256": "e0b342653f387bcfe1696d04541e7168f8f7f99ec93d4a33b36616973f8d27ba",
+      "chunk_ids": [
+        "server_access_notes.txt#0"
+      ]
+    },
+    "sisterhood_of_the_veil.md": {
+      "sha256": "08d06153fff110f07e5cfbd3d16426efa3a56215776d6be170663973ceac0198",
+      "chunk_ids": [
+        "sisterhood_of_the_veil.md#0",
+        "sisterhood_of_the_veil.md#1",
+        "sisterhood_of_the_veil.md#2",
+        "sisterhood_of_the_veil.md#3",
+        "sisterhood_of_the_veil.md#4",
+        "sisterhood_of_the_veil.md#5",
+        "sisterhood_of_the_veil.md#6",
+        "sisterhood_of_the_veil.md#7"
+      ]
+    },
+    "tobin.md": {
+      "sha256": "4f16e20ec19cde246a8169e1a079efbe1b889d9364c37be14f6b0447cd2d1f0c",
+      "chunk_ids": [
+        "tobin.md#0",
+        "tobin.md#1",
+        "tobin.md#2",
+        "tobin.md#3",
+        "tobin.md#4",
+        "tobin.md#5",
+        "tobin.md#6",
+        "tobin.md#7",
+        "tobin.md#8",
+        "tobin.md#9",
+        "tobin.md#10"
+      ]
+    },
+    "valdora.md": {
+      "sha256": "ec4cf6e6163723d93af7776a224a65f394c19d026eefb7777199de00b82d9d19",
+      "chunk_ids": [
+        "valdora.md#0",
+        "valdora.md#1",
+        "valdora.md#2"
+      ]
+    },
+    "vardan.md": {
+      "sha256": "245da6be506d2454ad71d9f6439f211fc358355ec8af28506d1dd5b5670cf5e9",
+      "chunk_ids": [
+        "vardan.md#0",
+        "vardan.md#1",
+        "vardan.md#2",
+        "vardan.md#3",
+        "vardan.md#4",
+        "vardan.md#5",
+        "vardan.md#6",
+        "vardan.md#7",
+        "vardan.md#8",
+        "vardan.md#9"
+      ]
+    },
+    "vardan_talisman.md": {
+      "sha256": "dab18c4832330f2bf52d083de63ab6bb71c70658d3f52c05c595dd3b22f61666",
+      "chunk_ids": [
+        "vardan_talisman.md#0"
+      ]
+    },
+    "vardan_trials.md": {
+      "sha256": "a7f4edbf870975cb56971fbf2cc6f0afe8b16d89755f63c2d8103c9cba557721",
+      "chunk_ids": [
+        "vardan_trials.md#0",
+        "vardan_trials.md#1",
+        "vardan_trials.md#2",
+        "vardan_trials.md#3",
+        "vardan_trials.md#4",
+        "vardan_trials.md#5",
+        "vardan_trials.md#6",
+        "vardan_trials.md#7"
+      ]
+    },
+    "varkas_duir_ceol.md": {
+      "sha256": "2172f7ba08d125a9f368bcc3418892d36e7290f32be6c93f728448f93cdeb3b3",
+      "chunk_ids": [
+        "varkas_duir_ceol.md#0",
+        "varkas_duir_ceol.md#1",
+        "varkas_duir_ceol.md#2",
+        "varkas_duir_ceol.md#3",
+        "varkas_duir_ceol.md#4",
+        "varkas_duir_ceol.md#5",
+        "varkas_duir_ceol.md#6",
+        "varkas_duir_ceol.md#7",
+        "varkas_duir_ceol.md#8",
+        "varkas_duir_ceol.md#9"
+      ]
+    },
+    "velmont.md": {
+      "sha256": "2cc0460a802d7f24e11ffef1b54bbc3fd31dce69b3159a6dacce34e4fc21bede",
+      "chunk_ids": [
+        "velmont.md#0",
+        "velmont.md#1",
+        "velmont.md#2"
+      ]
+    },
+    "harrowgate.md": {
+      "sha256": "b15e247a05b90dcc7d6618c53128d981f1a3a4d4b99c6b381a97d9767c454c71",
+      "chunk_ids": [
+        "harrowgate.md#0"
+      ]
+    }
+  },
+  "version": "20261214T103749857292Z"
+}

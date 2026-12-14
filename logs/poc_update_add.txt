@@ -1,0 +1,12 @@
+index updated at 2026-12-14 10:37 UTC: 1 files added, 0 changed, 0 removed; +1 / -0 chunks; 270 vectors, 1874 KB; 0 errors
+
+Рассуждение:
+1. В [1] сказано, что до прихода людей эту местность населяли sidhari.
+2. Люди прибыли во время First Landing, после чего sidhari покинули это место.
+
+Ответ: До прихода людей на месте Harrowgate жили sidhari [1].
+
+Источники:
+  [1] Harrowgate — Обзор (harrowgate.md, score 0.5651)
+
+— статус: ответ, 2233 мс, токены 891/71, $0.000125
