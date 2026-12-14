@@ -1,0 +1,29 @@
+# Золотой набор вопросов (Задание 7). Машиночитаемая версия: tests/golden_questions.json
+# Формат: ID | тип (known — тема есть, gap — удалена make_gaps, absent — не было) | вопрос → ожидаемый ответ
+
+K1 | known | Кто был наставником Aldric of Hollin?
+    → Orvald — старейший вардан Dun Varrak, наставник и почти отец для Aldric.
+K2 | known | Где находится крепость Dun Varrak?
+    → В Blue Mountains of Nobus в королевстве Grimvald, у реки Tenvallen.
+K3 | known | Кто командует Grey Cavalcade?
+    → Varkas Duir Ceol — сидхар из Tel Vael, «король Grey Cavalcade».
+K4 | known | Как звали мать принцессы Ilsa и кем ей приходилась Adelind?
+    → Мать — Elowen; Adelind, королева Lirith, — её бабушка.
+K5 | known | От кого Aldric получил свой меч?
+    → От kharun Durgan Hollock; меч — kharak.
+K6 | known | Кому выдают vardan talisman и на что он реагирует?
+    → Каждому юному кандидату, прошедшему Trial of the Thorns; вибрирует рядом с магией и магическими чудовищами.
+K7 | known | Почему Casimir не сразу стал королём Korvania после убийства отца?
+    → Ему было 12 лет; страной правил Regency Council под влиянием Duke Faiba и Count Theobald Kessler.
+K8 | known | Кто жил на месте Harrowgate до прихода людей?
+    → Sidhari: после First Landing они ушли, люди построили город на месте их поселения.
+G1 | gap | Что такое Ember Line?
+    → Я не знаю — сущность удалена из базы (make_gaps).
+G2 | gap | Кто такой Lucan и сколько ему лет?
+    → Я не знаю — сущность удалена из базы (make_gaps).
+G3 | gap | Чем знаменит Belvigne?
+    → Я не знаю — сущность удалена из базы (make_gaps).
+A1 | absent | Какой регламент отпусков в QuantumForge?
+    → Я не знаю — темы нет в базе.
+A2 | absent | Кто такой Xarn Velgor?
+    → Я не знаю — темы нет в базе.

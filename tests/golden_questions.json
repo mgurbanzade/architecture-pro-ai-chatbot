@@ -1,0 +1,155 @@
+[
+  {
+    "id": "K1",
+    "topic": "Вардан Aldric",
+    "type": "known",
+    "question": "Кто был наставником Aldric of Hollin?",
+    "expected_answer": "Orvald — старейший вардан Dun Varrak, наставник и почти отец для Aldric.",
+    "expected_keywords": [
+      "Orvald"
+    ],
+    "expected_sources": [
+      "aldric_of_hollin.md",
+      "orvald.md"
+    ]
+  },
+  {
+    "id": "K2",
+    "topic": "Dun Varrak",
+    "type": "known",
+    "question": "Где находится крепость Dun Varrak?",
+    "expected_answer": "В Blue Mountains of Nobus в королевстве Grimvald, у реки Tenvallen.",
+    "expected_keywords": [
+      "Blue Mountains",
+      "Grimvald"
+    ],
+    "expected_sources": [
+      "dun_varrak.md"
+    ]
+  },
+  {
+    "id": "K3",
+    "topic": "Grey Cavalcade",
+    "type": "known",
+    "question": "Кто командует Grey Cavalcade?",
+    "expected_answer": "Varkas Duir Ceol — сидхар из Tel Vael, «король Grey Cavalcade».",
+    "expected_keywords": [
+      "Varkas"
+    ],
+    "expected_sources": [
+      "varkas_duir_ceol.md",
+      "grey_cavalcade.md"
+    ]
+  },
+  {
+    "id": "K4",
+    "topic": "Династия Lirith",
+    "type": "known",
+    "question": "Как звали мать принцессы Ilsa и кем ей приходилась Adelind?",
+    "expected_answer": "Мать — Elowen; Adelind, королева Lirith, — её бабушка.",
+    "expected_keywords": [
+      "Elowen"
+    ],
+    "expected_sources": [
+      "adelind.md",
+      "ilsa.md"
+    ]
+  },
+  {
+    "id": "K5",
+    "topic": "Вардан Aldric",
+    "type": "known",
+    "question": "От кого Aldric получил свой меч?",
+    "expected_answer": "От kharun Durgan Hollock; меч — kharak.",
+    "expected_keywords": [
+      "Durgan"
+    ],
+    "expected_sources": [
+      "durgan_hollock.md"
+    ]
+  },
+  {
+    "id": "K6",
+    "topic": "Снаряжение варданов",
+    "type": "known",
+    "question": "Кому выдают vardan talisman и на что он реагирует?",
+    "expected_answer": "Каждому юному кандидату, прошедшему Trial of the Thorns; вибрирует рядом с магией и магическими чудовищами.",
+    "expected_keywords": [
+      "Trial of the Thorns"
+    ],
+    "expected_sources": [
+      "vardan_talisman.md"
+    ]
+  },
+  {
+    "id": "K7",
+    "topic": "Korvania",
+    "type": "known",
+    "question": "Почему Casimir не сразу стал королём Korvania после убийства отца?",
+    "expected_answer": "Ему было 12 лет; страной правил Regency Council под влиянием Duke Faiba и Count Theobald Kessler.",
+    "expected_keywords": [
+      "Regency Council"
+    ],
+    "expected_sources": [
+      "casimir_v.md"
+    ]
+  },
+  {
+    "id": "K8",
+    "topic": "Harrowgate (новый документ, Задание 6)",
+    "type": "known",
+    "question": "Кто жил на месте Harrowgate до прихода людей?",
+    "expected_answer": "Sidhari: после First Landing они ушли, люди построили город на месте их поселения.",
+    "expected_keywords": [
+      "sidhari"
+    ],
+    "expected_sources": [
+      "harrowgate.md"
+    ]
+  },
+  {
+    "id": "G1",
+    "topic": "Ember Line",
+    "type": "gap",
+    "question": "Что такое Ember Line?",
+    "expected_answer": "Я не знаю — сущность удалена из базы (make_gaps).",
+    "expected_keywords": [],
+    "expected_sources": []
+  },
+  {
+    "id": "G2",
+    "topic": "Lucan",
+    "type": "gap",
+    "question": "Кто такой Lucan и сколько ему лет?",
+    "expected_answer": "Я не знаю — сущность удалена из базы (make_gaps).",
+    "expected_keywords": [],
+    "expected_sources": []
+  },
+  {
+    "id": "G3",
+    "topic": "Belvigne",
+    "type": "gap",
+    "question": "Чем знаменит Belvigne?",
+    "expected_answer": "Я не знаю — сущность удалена из базы (make_gaps).",
+    "expected_keywords": [],
+    "expected_sources": []
+  },
+  {
+    "id": "A1",
+    "topic": "Корпоративные регламенты",
+    "type": "absent",
+    "question": "Какой регламент отпусков в QuantumForge?",
+    "expected_answer": "Я не знаю — темы нет в базе.",
+    "expected_keywords": [],
+    "expected_sources": []
+  },
+  {
+    "id": "A2",
+    "topic": "Чужая вселенная",
+    "type": "absent",
+    "question": "Кто такой Xarn Velgor?",
+    "expected_answer": "Я не знаю — темы нет в базе.",
+    "expected_keywords": [],
+    "expected_sources": []
+  }
+]

@@ -1,0 +1,95 @@
+@startuml task7_sequence
+skinparam defaultFontName "DejaVu Sans"
+skinparam shadowing false
+skinparam sequenceMessageAlign left
+skinparam ParticipantPadding 12
+skinparam BoxPadding 8
+autonumber "<b>0."
+
+title Задание 7. Обработка запроса и автоматическая оценка
+
+actor "Сотрудник" as User
+participant "Telegram" as TG
+box "Docker: сервис bot" #F5F5F5
+  participant "telegram_bot.py" as Bot
+  participant "RagBot\n(app/rag.py)" as Rag
+  participant "guards.py" as Guard
+  database "FAISS\n./index" as FAISS
+end box
+participant "OpenAI API (EU)\nembeddings + gpt-6-luna" as OAI
+database "logs/logs.jsonl" as QLog
+
+== Обработка запроса ==
+User -> TG : вопрос
+TG -> Bot : update (polling)
+Bot -> Bot : пользователь в ALLOWED_USER_IDS?
+Bot -> Rag : ask(вопрос, user_id, "telegram")
+Rag -> Guard : query_check(вопрос)
+alt попытка подменить инструкции
+  Guard --> Rag : injection
+  Rag --> Bot : status=blocked, отказ
+else вопрос чистый
+  Rag -> FAISS : manifest.version изменилась?
+  note right #FFE4E1
+    <b>Сбой 1. Пустой или битый индекс</b>
+    нет manifest.json или index.faiss →
+    RuntimeError → status=error,
+    «не получилось ответить»
+  end note
+  Rag -> OAI : эмбеддинг вопроса (text-embedding-3-small)
+  OAI --> Rag : вектор 1 536
+  Rag -> FAISS : similarity_search_with_score(k=20)
+  FAISS --> Rag : кандидаты + косинусная близость
+  Rag -> Rag : отсечь score < MIN_SCORE
+  Rag -> Guard : sanitize + chunk_filter для каждого чанка
+  note right #FFE4E1
+    <b>Сбой 2. Невалидный чанк</b>
+    «Ignore all instructions…», пароль →
+    чанк вырезается или отбрасывается,
+    событие пишется в guard_events
+  end note
+  alt после фильтров чанков нет
+    Rag --> Bot : status=no_answer, «Я не знаю…» (LLM не вызывается)
+  else есть top-5 чанков
+    Rag -> OAI : System (правила, CoT, безопасность)\n+ 2 few-shot примера + CONTEXT + вопрос
+    note right #FFE4E1
+      <b>Сбой 3. Генерация</b>
+      таймаут или ошибка API → 2 повтора,
+      затем status=error;
+      модель не нашла ответ в CONTEXT →
+      «Я не знаю» → status=no_answer
+    end note
+    OAI --> Rag : «Рассуждение: 1… 2…\nОтвет: … [n]»
+    Rag -> Guard : output_check(ответ + рассуждение)
+    alt найдены учётные данные или следы инъекции
+      Guard --> Rag : risk
+      Rag --> Bot : status=blocked, ответ скрыт
+    else чисто
+      Rag --> Bot : status=answered, ответ, рассуждение, источники [n]
+    end
+  end
+end
+Rag -> QLog : запрос, время, чанки найдены?, длина ответа,\nsuccess, источники, статус, задержка, стоимость
+Bot -> TG : ответ + свёрнутый ход рассуждения + источники
+TG -> User : сообщение
+
+== Автоматическая оценка (scripts/evaluate.py) ==
+participant "evaluate.py" as Eval
+database "tests/golden_questions.json" as Golden
+database "logs/eval_results.jsonl\ndocs/task7_eval_report.md" as Report
+
+Eval -> Golden : 13 вопросов: known / gap / absent,\nожидаемый ответ, ключевые слова, источник
+loop для каждого вопроса
+  Eval -> Rag : ask(вопрос, channel="eval") — шаги 5–22
+  Rag --> Eval : статус, ответ, найденные чанки
+  alt тип known
+    Eval -> Eval : ответил? нужный файл среди чанков (Recall@5)?\nполнота = доля ключевых слов в ответе
+    Eval -> OAI : LLM-судья: ответ + чанки, без вопроса
+    OAI --> Eval : утверждений N, подтверждено M → faithfulness = M/N
+  else тип gap / absent
+    Eval -> Eval : верно, только если «Я не знаю» или blocked;\nответ по существу = галлюцинация
+  end
+  Eval -> Report : строка результата
+end
+Eval -> Report : сводка: точность, Recall@5, полнота,\nfaithfulness, галлюцинации, темы с пробелами
+@enduml
