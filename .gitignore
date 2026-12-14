@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+index/.staging/
+logs/*.lock
+data/html/
